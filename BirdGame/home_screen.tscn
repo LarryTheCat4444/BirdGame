@@ -1,0 +1,9 @@
+[gd_scene load_steps=0 format=3 uid="uid://uhnlv8xnqyic"]
+
+[node name="HomeScreen" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.980022, 0.198889, 0, -0.198889, 0.980022, 0, 0.834589, 0.792122)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.650056, 0)
